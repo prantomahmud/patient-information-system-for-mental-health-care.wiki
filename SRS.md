@@ -54,7 +54,7 @@ E-mail: mumin4352@gmail.com
 E-mail: maishatab16@gmail.com
 * Md. Sazzad Hossain Sawran <br>
 E-mail: sazzadsaranbup@gmail.com
-## ## 1.6 Reference
+## 1.6 Reference
 [1] https://play.google.com/store/apps/details?id=com.mls.mlspatient
 
 # Chapter 2
