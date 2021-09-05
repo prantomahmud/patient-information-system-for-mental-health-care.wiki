@@ -1,4 +1,5 @@
-****Prepared by****<br>
+# Software Requirements Specification for a patient information system for mental health care
+**Prepared by**<br>
 
 FAHMIDA ISLAM IREEN - 18511006 <br>
 MAISHA TABASSUM - 18511016<br>
