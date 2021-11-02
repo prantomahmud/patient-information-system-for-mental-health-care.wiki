@@ -17,7 +17,7 @@ HOSPITAL_NAME
 
 TOTAL_PATIENT
 
-**# Method Name:**
+### Method Name:
 Method name should in lower case. For multiple word variable the should in “lower_case_with_underscores”.
 
 Example:
