@@ -1,4 +1,4 @@
-# **# Naming Conventions:**
+# **Naming Conventions:**
 Variable Name:
 Variable name should in lower case. For multiple word variable the should in “lower_case_with_underscores”.
 
