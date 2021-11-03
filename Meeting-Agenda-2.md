@@ -1,4 +1,4 @@
-**Date/Location:** 5-Sep-2021, Zoom Meeting
+**Date/Location:** 10-Sep-2021, Zoom Meeting
 ### Information Updates/Reminders
 In the next 1 week, we are going to work on a used case diagram, use case details, and Er diagram.
 ### Decisions Needed
